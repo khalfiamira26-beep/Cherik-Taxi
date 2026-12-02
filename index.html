@@ -5,135 +5,125 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cherik Taxi</title>
     <link rel="stylesheet" href="style.css">
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
 </head>
-<body>
-
-    <header>
+<body class="bg-light text-dark">
+    <header class="bg-primary text-white text-center py-4 shadow">
         <h1>🚕 Cherik Taxi</h1>
         <p>Votre transport, notre priorité</p>
     </header>
-
-    <div class="container">
-
-        <!-- Menu gauche -->
-        <nav class="menu">
-            <h3>Menu</h3>
-
-            <button id="btnAccueil">Accueil</button>
-            <button id="btnReservation">Réservation</button>
-            <button id="btnServices">Services</button>
-        </nav>
-
-        <!-- Contenu principal -->
-        <main>
-
-            <!-- Accueil -->
-            <section id="accueil">
-                <div class="welcome">
-                <h1>Bienvenue Au Site Web</h1>
-                <h2>Bienvenue chez Cherik Taxi</h2>
+    <div class="container-fluid my-4">
+        <div class="row g-4">
+            <!-- Menu gauche -->
+            <nav class="col-12 col-md-3 col-lg-2">
+                <div class="bg-white p-3 rounded-4 shadow-sm">
+                    <h3 class="text-primary">Menu</h3>
+                    <div class="d-grid gap-2">
+                        <button id="btnAccueil" class="btn btn-primary">Accueil</button>
+                        <button id="btnReservation" class="btn btn-primary">Réservation</button>
+                        <button id="btnServices" class="btn btn-primary">Services</button>
+                    </div>
                 </div>
-                <h2>Votre Transport, Notre Priorité</h2>
-                <p>
-                    Cherik Taxi vous propose un service de transport
-                    rapide, confortable et sécurisé.
-                </p>
-
-                <h3>Pourquoi choisir Cherik Taxi ?</h3>
-
-                <p>✔ Service rapide</p>
-                <p>✔ Chauffeurs professionnels</p>
-                <p>✔ Confort et sécurité</p>
-            </section>
-
-            <!-- Réservation -->
-            <section id="reservation">
-                <h2>Réserver un taxi</h2>
-
-                <label>Départ :</label>
-                <input type="text" id="depart" placeholder="Ville de départ">
-
-                <label>Destination :</label>
-                <input type="text" id="destination" placeholder="Ville d'arrivée">
-
-                <label>Date :</label>
-                <input type="date" id="date">
-
-                <label>Heure :</label>
-                <input type="time" id="heure">
-
-                <button id="btnReserver">Réserver</button>
-
-                <p id="message"></p>
-
-                <h3>Dernière réservation</h3>
-
-                <table>
-                    <tr>
-                        <th>Départ</th>
-                        <th>Destination</th>
-                        <th>Date</th>
-                        <th>Heure</th>
-                    </tr>
-
-                    <tr>
-                        <td id="d1">-</td>
-                        <td id="d2">-</td>
-                        <td id="d3">-</td>
-                        <td id="d4">-</td>
-                    </tr>
-                </table>
-            </section>
-
-            <!-- Services -->
-            <section id="services">
-                <h2>Nos Services</h2>
-
-                <div class="service">
-                    <h3>🚖 Transport urbain</h3>
-                    <p>Transport rapide dans toute la ville.</p>
+            </nav>
+            <!-- Contenu principal -->
+            <main class="col-12 col-md-6 col-lg-8">
+                <div class="bg-white p-4 rounded-4 shadow-sm">
+                    <!-- Accueil -->
+                    <section id="accueil">
+                        <div class="welcome text-center p-4 rounded-4 mb-4">
+                            <h1>Bienvenue Au Site Web</h1>
+                            <h2>Bienvenue chez Cherik Taxi</h2>
+                        </div>
+                        <h2 class="text-primary border-bottom border-2 pb-2">
+                            Votre Transport, Notre Priorité
+                        </h2>
+                        <p>
+                            Cherik Taxi vous propose un service de transport
+                            rapide, confortable et sécurisé.
+                        </p>
+                        <h3 class="mt-4">Pourquoi choisir Cherik Taxi ?</h3>
+                        <p>✔ Service rapide</p>
+                        <p>✔ Chauffeurs professionnels</p>
+                        <p>✔ Confort et sécurité</p>
+                    </section>
+                    <!-- Réservation -->
+                    <section id="reservation">
+                        <h2 class="text-primary border-bottom border-2 pb-2 ">
+                            Réserver un taxi
+                        </h2>
+                        <label class="form-label fw-bold mt-3">Départ :</label>
+                        <input type="text" id="depart" class="form-control"
+                        placeholder="Ville de départ">
+                        <label class="form-label fw-bold mt-3">Destination :</label>
+                        <input type="text" id="destination" class="form-control"
+                        placeholder="Ville d'arrivée">
+                        <label class="form-label fw-bold mt-3">Date :</label>
+                        <input type="date" id="date" class="form-control">
+                        <label class="form-label fw-bold mt-3">Heure :</label>
+                        <input type="time" id="heure" class="form-control">
+                        <button id="btnReserver" class="btn btn-success mt-4">
+                            Réserver
+                        </button>
+                        <p id="message" class="fw-bold mt-3"></p>
+                        <h3 class="mt-4">Dernière réservation</h3>
+                        <div class="table-responsive">
+                            <table class="table table-bordered table-striped text-center mt-3">
+                                <tr class="table-primary">
+                                    <th>Départ</th>
+                                    <th>Destination</th>
+                                    <th>Date</th>
+                                    <th>Heure</th>
+                                </tr>
+                                <tr>
+                                    <td id="d1">-</td>
+                                    <td id="d2">-</td>
+                                    <td id="d3">-</td>
+                                    <td id="d4">-</td>
+                                </tr>
+                            </table>
+                        </div>
+                    </section>
+                    <!-- Services -->
+                    <section id="services">
+                        <h2 class="text-primary border-bottom border-2 pb-2">
+                            Nos Services
+                        </h2>
+                        <div class="bg-light p-3 mt-3 rounded-3 shadow-sm border-start border-5 border-primary">
+                            <h3 class="text-primary">🚖 Transport urbain</h3>
+                            <p>Transport rapide dans toute la ville.</p>
+                        </div>
+                        <div class="bg-light p-3 mt-3 rounded-3 shadow-sm border-start border-5 border-primary">
+                            <h3 class="text-primary">✈️ Transport vers l'aéroport</h3>
+                            <p>Déplacement vers les aéroports.</p>
+                        </div>
+                        <div class="bg-light p-3 mt-3 rounded-3 shadow-sm border-start border-5 border-primary">
+                            <h3 class="text-primary">🕒 Service disponible</h3>
+                            <p>Réservation selon vos besoins.</p>
+                        </div>
+                    </section>
                 </div>
-
-                <div class="service">
-                    <h3>✈️ Transport vers l'aéroport</h3>
-                    <p>Déplacement vers les aéroports.</p>
+            </main>
+            <!-- Informations droite -->
+            <aside class="col-12 col-md-3 col-lg-2">
+                <div class="bg-white p-3 rounded-4 text-center shadow-sm">
+                    <h3 class="text-primary">Infos rapides</h3>
+                    <p>📞 Téléphone</p>
+                    <p>+216 XX XXX XXX</p>
+                    <hr>
+                    <p>🕒 Disponibilité</p>
+                    <p>7j/7</p>
+                    <hr>
+                    <p>🚕 Notre véhicule</p>
+                    <div class="taxi">🚕</div>
+                    <p>Voyagez en toute tranquillité !</p>
                 </div>
-
-                <div class="service">
-                    <h3>🕒 Service disponible</h3>
-                    <p>Réservation selon vos besoins.</p>
-                </div>
-            </section>
-
-        </main>
-
-        <!-- Informations droite -->
-        <aside>
-            <h3>Infos rapides</h3>
-
-            <p>📞 Téléphone</p>
-            <p>+216  XX XXX XXX</p>
-
-            <hr>
-
-            <p>🕒 Disponibilité</p>
-            <p>7j/7</p>
-
-            <hr>
-
-            <p>🚕 Notre véhicule</p>
-            <div class="taxi">🚕</div>
-
-            <p>Voyagez en toute tranquillité !</p>
-        </aside>
-
+            </aside>
+        </div>
     </div>
-
-    <footer>
+    <footer class="bg-primary text-white text-center py-3 mt-4">
         <p>© 2026 Cherik Taxi - Tous droits réservés</p>
     </footer>
-
     <script src="script.js"></script>
-
 </body>
 </html>
