@@ -55,7 +55,10 @@ function reserver() {
         message.textContent = "Le départ et la destination doivent être différents !";
 
     }
+    else if (new Date(date)< new Date()) {
 
+    message.textContent = "Veuillez choisir une date valide !"; 
+    }
     else {
 
         document.getElementById("d1").textContent = depart;
